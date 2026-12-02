@@ -42,3 +42,7 @@ To try a skill locally, copy or symlink its folder into `~/.claude/skills/` (or 
 ## When adding a skill
 
 Add a row to the Skills table in `README.md` (name linked to its `SKILL.md`, what it does, arguments) and, if it has scripts, a short table of them.
+
+## Agent docs
+
+`CLAUDE.md` and `AGENTS.md` share the same body (everything after the four-line header); `GEMINI.md` just imports `AGENTS.md`. When you change one, apply the same change to the other and check with `diff <(tail -n +5 CLAUDE.md) <(tail -n +5 AGENTS.md)`.
